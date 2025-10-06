@@ -1,0 +1,85 @@
+PROMPT UNTUK VIBECODING:
+
+"Buatkan web aplikasi QR Code Generator dengan fitur AI yang komprehensif dengan spesifikasi berikut:
+
+## FITUR UTAMA:
+1. **AI-Powered QR Generation**
+   - Input: URL, text, vCard, WiFi, file upload
+   - AI art generator dengan multiple style presets
+   - Custom prompt untuk AI design generation
+   - Real-time preview dengan scan simulation
+
+2. **Advanced Customization**
+   - Logo upload dan auto-positioning
+   - Custom color picker dengan brand palette
+   - Multiple shapes: square, circle, heart, hexagon
+   - Frame styles dan decorative elements
+   - Typography options untuk embedded text
+
+3. **Smart Analytics Dashboard**
+   - Real-time scan tracking dengan geolocation
+   - Device dan browser analytics
+   - Time-based performance graphs
+   - Export data ke CSV/PDF
+   - A/B testing untuk multiple QR variants
+
+## FITUR INOVATIF TAMBAHAN:
+1. **AR Integration**
+   - AR preview mode untuk QR placement
+   - QR code yang trigger AR experience
+   - Virtual product try-on melalui QR scan
+
+2. **Blockchain Security**
+   - Blockchain-verified QR codes
+   - Anti-counterfeit verification system
+   - Digital signature untuk authenticity
+
+3. **IoT Connectivity**
+   - Smart device setup QR codes
+   - Real-time data integration dari IoT sensors
+   - Voice assistant activation
+
+4. **Collaborative Features**
+   - Team workspace untuk multiple users
+   - Template sharing community
+   - Version control untuk QR designs
+   - Comment dan approval system
+
+5. **Business Intelligence**
+   - Heat map visualization
+   - Customer journey mapping
+   - ROI calculation tools
+   - Competitor benchmarking
+
+## TECH STACK:
+- Frontend: React.js + Tailwind CSS
+- Backend: Node.js + Express
+- Database: PostgreSQL untuk analytics
+- AI Integration: OpenAI/Claude API untuk AI art
+- Blockchain: Web3.js untuk verification
+- Analytics: Custom analytics engine
+- File Storage: AWS S3 untuk assets
+
+## UI/UX REQUIREMENTS:
+- Mobile-first responsive design
+- Dark/light theme toggle
+- Drag-drop interface untuk logo upload
+- Real-time preview dengan scan simulation
+- Intuitive wizard untuk QR creation
+- Dashboard dengan modern charts dan graphs
+
+## MONETIZATION FEATURES:
+- Freemium model dengan usage limits
+- Subscription tiers (Basic, Pro, Enterprise)
+- API access untuk developers
+- White-label solutions
+- Bulk processing untuk enterprise
+
+## SECURITY & COMPLIANCE:
+- 2FA authentication
+- GDPR compliance
+- Data encryption
+- Rate limiting
+- Anti-abuse mechanisms
+
+Buatkan struktur project lengkap dengan file organization, database schema, API endpoints, dan component architecture. Include juga sample code untuk core functionalities dan integration examples untuk fitur AI dan blockchain."
