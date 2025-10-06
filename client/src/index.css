@@ -1,0 +1,312 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* LIGHT MODE */
+:root {
+  --button-outline: rgba(0,0,0, .10);
+  --badge-outline: rgba(0,0,0, .05);
+
+  /* Automatic computation of border around primary / danger buttons */
+  --opaque-button-border-intensity: -8; /* In terms of percentages */
+
+  /* Backgrounds applied on top of other backgrounds when hovered/active */
+  --elevate-1: rgba(0,0,0, .03);
+  --elevate-2: rgba(0,0,0, .08);
+
+  --background: 0 0% 100%;
+
+  --foreground: 220 13% 13%;
+
+  --border: 220 13% 91%;
+
+  --card: 220 14% 96%;
+
+  --card-foreground: 220 13% 13%;
+
+  --card-border: 220 13% 88%;
+
+  --sidebar: 220 14% 93%;
+
+  --sidebar-foreground: 220 13% 13%;
+
+  --sidebar-border: 220 13% 85%;
+
+  --sidebar-primary: 263 70% 50%;
+
+  --sidebar-primary-foreground: 263 10% 98%;
+
+  --sidebar-accent: 220 14% 88%;
+
+  --sidebar-accent-foreground: 220 13% 18%;
+
+  --sidebar-ring: 263 70% 50%;
+
+  --popover: 220 14% 91%;
+
+  --popover-foreground: 220 13% 13%;
+
+  --popover-border: 220 13% 83%;
+
+  --primary: 263 70% 50%;
+
+  --primary-foreground: 263 10% 98%;
+
+  --secondary: 220 14% 85%;
+
+  --secondary-foreground: 220 13% 18%;
+
+  --muted: 220 14% 88%;
+
+  --muted-foreground: 220 9% 46%;
+
+  --accent: 220 15% 86%;
+
+  --accent-foreground: 220 13% 18%;
+
+  --destructive: 0 84% 45%;
+
+  --destructive-foreground: 0 10% 98%;
+
+  --input: 220 13% 75%;
+  --ring: 263 70% 50%;
+  --chart-1: 263 70% 50%;
+  --chart-2: 199 89% 48%;
+  --chart-3: 142 76% 36%;
+  --chart-4: 280 65% 60%;
+  --chart-5: 38 92% 50%;
+
+  --font-sans: Inter, sans-serif;
+  --font-serif: Georgia, serif;
+  --font-mono: JetBrains Mono, monospace;
+  --radius: .5rem;
+  --shadow-2xs: 0px 1px 2px 0px hsl(220 13% 13% / 0.05);
+  --shadow-xs: 0px 1px 3px 0px hsl(220 13% 13% / 0.08);
+  --shadow-sm: 0px 2px 4px 0px hsl(220 13% 13% / 0.06), 0px 1px 2px -1px hsl(220 13% 13% / 0.08);
+  --shadow: 0px 4px 6px 0px hsl(220 13% 13% / 0.07), 0px 2px 4px -1px hsl(220 13% 13% / 0.09);
+  --shadow-md: 0px 6px 12px 0px hsl(220 13% 13% / 0.08), 0px 4px 6px -2px hsl(220 13% 13% / 0.10);
+  --shadow-lg: 0px 12px 24px 0px hsl(220 13% 13% / 0.10), 0px 6px 12px -4px hsl(220 13% 13% / 0.12);
+  --shadow-xl: 0px 20px 40px 0px hsl(220 13% 13% / 0.12), 0px 10px 20px -6px hsl(220 13% 13% / 0.14);
+  --shadow-2xl: 0px 32px 64px 0px hsl(220 13% 13% / 0.14);
+  --tracking-normal: 0em;
+  --spacing: 0.25rem;
+
+  /* Automatically computed borders - intensity can be controlled by the user by the --opaque-button-border-intensity setting */
+
+  /* Fallback for older browsers */
+  --sidebar-primary-border: hsl(var(--sidebar-primary));
+  --sidebar-primary-border: hsl(from hsl(var(--sidebar-primary)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
+
+  /* Fallback for older browsers */
+  --sidebar-accent-border: hsl(var(--sidebar-accent));
+  --sidebar-accent-border: hsl(from hsl(var(--sidebar-accent)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
+
+  /* Fallback for older browsers */
+  --primary-border: hsl(var(--primary));
+  --primary-border: hsl(from hsl(var(--primary)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
+
+  /* Fallback for older browsers */
+  --secondary-border: hsl(var(--secondary));
+  --secondary-border: hsl(from hsl(var(--secondary)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
+
+  /* Fallback for older browsers */
+  --muted-border: hsl(var(--muted));
+  --muted-border: hsl(from hsl(var(--muted)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
+
+  /* Fallback for older browsers */
+  --accent-border: hsl(var(--accent));
+  --accent-border: hsl(from hsl(var(--accent)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
+
+  /* Fallback for older browsers */
+  --destructive-border: hsl(var(--destructive));
+  --destructive-border: hsl(from hsl(var(--destructive)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
+}
+
+.dark {
+  --button-outline: rgba(255,255,255, .10);
+  --badge-outline: rgba(255,255,255, .05);
+
+  --opaque-button-border-intensity: 9;  /* In terms of percentages */
+
+  /* Backgrounds applied on top of other backgrounds when hovered/active */
+  --elevate-1: rgba(255,255,255, .04);
+  --elevate-2: rgba(255,255,255, .09);
+
+  --background: 222 47% 11%;
+
+  --foreground: 210 20% 98%;
+
+  --border: 217 19% 27%;
+
+  --card: 217 33% 17%;
+
+  --card-foreground: 210 20% 98%;
+
+  --card-border: 217 19% 24%;
+
+  --sidebar: 217 33% 14%;
+
+  --sidebar-foreground: 210 20% 98%;
+
+  --sidebar-border: 217 19% 21%;
+
+  --sidebar-primary: 263 60% 65%;
+
+  --sidebar-primary-foreground: 263 10% 98%;
+
+  --sidebar-accent: 217 33% 20%;
+
+  --sidebar-accent-foreground: 210 20% 98%;
+
+  --sidebar-ring: 263 60% 65%;
+
+  --popover: 217 33% 20%;
+
+  --popover-foreground: 210 20% 98%;
+
+  --popover-border: 217 19% 27%;
+
+  --primary: 263 60% 65%;
+
+  --primary-foreground: 263 10% 98%;
+
+  --secondary: 217 33% 23%;
+
+  --secondary-foreground: 210 20% 98%;
+
+  --muted: 217 33% 19%;
+
+  --muted-foreground: 217 11% 65%;
+
+  --accent: 217 33% 21%;
+
+  --accent-foreground: 210 20% 98%;
+
+  --destructive: 0 70% 45%;
+
+  --destructive-foreground: 0 10% 98%;
+
+  --input: 217 19% 35%;
+  --ring: 263 60% 65%;
+  --chart-1: 263 60% 75%;
+  --chart-2: 199 89% 68%;
+  --chart-3: 142 76% 56%;
+  --chart-4: 280 65% 75%;
+  --chart-5: 38 92% 65%;
+
+  --shadow-2xs: 0px 1px 2px 0px hsl(0 0% 0% / 0.20);
+  --shadow-xs: 0px 1px 3px 0px hsl(0 0% 0% / 0.25);
+  --shadow-sm: 0px 2px 4px 0px hsl(0 0% 0% / 0.22), 0px 1px 2px -1px hsl(0 0% 0% / 0.28);
+  --shadow: 0px 4px 6px 0px hsl(0 0% 0% / 0.24), 0px 2px 4px -1px hsl(0 0% 0% / 0.30);
+  --shadow-md: 0px 6px 12px 0px hsl(0 0% 0% / 0.26), 0px 4px 6px -2px hsl(0 0% 0% / 0.32);
+  --shadow-lg: 0px 12px 24px 0px hsl(0 0% 0% / 0.28), 0px 6px 12px -4px hsl(0 0% 0% / 0.34);
+  --shadow-xl: 0px 20px 40px 0px hsl(0 0% 0% / 0.30), 0px 10px 20px -6px hsl(0 0% 0% / 0.36);
+  --shadow-2xl: 0px 32px 64px 0px hsl(0 0% 0% / 0.32);
+
+  /* Automatically computed borders - intensity can be controlled by the user by the --opaque-button-border-intensity setting */
+  --sidebar-primary-border: hsl(var(--sidebar-primary));
+  --sidebar-primary-border: hsl(from hsl(var(--sidebar-primary)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
+
+  --sidebar-accent-border: hsl(var(--sidebar-accent));
+  --sidebar-accent-border: hsl(from hsl(var(--sidebar-accent)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
+
+  --primary-border: hsl(var(--primary));
+  --primary-border: hsl(from hsl(var(--primary)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
+
+  --secondary-border: hsl(var(--secondary));
+  --secondary-border: hsl(from hsl(var(--secondary)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
+
+  --muted-border: hsl(var(--muted));
+  --muted-border: hsl(from hsl(var(--muted)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
+
+  --accent-border: hsl(var(--accent));
+  --accent-border: hsl(from hsl(var(--accent)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
+
+  --destructive-border: hsl(var(--destructive));
+  --destructive-border: hsl(from hsl(var(--destructive)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply font-sans antialiased bg-background text-foreground;
+  }
+}
+
+@layer utilities {
+
+  /* Hide ugly search cancel button in Chrome until we can style it properly */
+  input[type="search"]::-webkit-search-cancel-button {
+    @apply hidden;
+  }
+
+  /* Placeholder styling for contentEditable div */
+  [contenteditable][data-placeholder]:empty::before {
+    content: attr(data-placeholder);
+    color: hsl(var(--muted-foreground));
+    pointer-events: none;
+  }
+
+  .no-default-hover-elevate {}
+
+  .no-default-active-elevate {}
+
+  .toggle-elevate::before,
+  .toggle-elevate-2::before {
+    content: "";
+    pointer-events: none;
+    position: absolute;
+    inset: 0px;
+    border-radius: inherit;
+    z-index: -1;
+  }
+
+  .toggle-elevate.toggle-elevated::before {
+    background-color: var(--elevate-2);
+  }
+
+  .border.toggle-elevate::before {
+    inset: -1px;
+  }
+
+  .hover-elevate:not(.no-default-hover-elevate),
+  .active-elevate:not(.no-default-active-elevate),
+  .hover-elevate-2:not(.no-default-hover-elevate),
+  .active-elevate-2:not(.no-default-active-elevate) {
+    position: relative;
+    z-index: 0;
+  }
+
+  .hover-elevate:not(.no-default-hover-elevate)::after,
+  .active-elevate:not(.no-default-active-elevate)::after,
+  .hover-elevate-2:not(.no-default-hover-elevate)::after,
+  .active-elevate-2:not(.no-default-active-elevate)::after {
+    content: "";
+    pointer-events: none;
+    position: absolute;
+    inset: 0px;
+    border-radius: inherit;
+    z-index: 999;
+  }
+
+  .hover-elevate:hover:not(.no-default-hover-elevate)::after,
+  .active-elevate:active:not(.no-default-active-elevate)::after {
+    background-color: var(--elevate-1);
+  }
+
+  .hover-elevate-2:hover:not(.no-default-hover-elevate)::after,
+  .active-elevate-2:active:not(.no-default-active-elevate)::after {
+    background-color: var(--elevate-2);
+  }
+
+  .border.hover-elevate:not(.no-hover-interaction-elevate)::after,
+  .border.active-elevate:not(.no-active-interaction-elevate)::after,
+  .border.hover-elevate-2:not(.no-hover-interaction-elevate)::after,
+  .border.active-elevate-2:not(.no-active-interaction-elevate)::after,
+  .border.hover-elevate:not(.no-hover-interaction-elevate)::after {
+    inset: -1px;
+  }
+}
